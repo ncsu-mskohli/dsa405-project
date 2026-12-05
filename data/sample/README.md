@@ -1,0 +1,1 @@
+This file contains the sample datasets scraped on 12/4/2026 via [the P3 notebook](notebooks/DSA405_002_FA26_P3_mskohli.ipynb) that can be used to investigate. Note that [the P3 notebook](notebooks/DSA405_002_FA26_P3_mskohli.ipynb) itself can scrape the data fresh, and also performs analysis on the spot, this is just a sample of what it scraped once.
