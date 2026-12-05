@@ -1,4 +1,4 @@
-# dsa405-project
+# [dsa405](https://github.com/jon-holt/DSA-405-Student)-project
 This is a project that intends to help compare how used car dealerships price their cars. It compares prices for identical models to see which dealerships charge more for "the same things." It is not very comprehensive, however, at this stage.
 <br><br>
 **Structure:** [Notebooks](notebooks/) has the code files. [Data](data/) has the data. Each folder has its own `README.md` file/s with descriptors on what's in it and how to navigate it. This `README.md` file is the homepage for the entire project.
